@@ -62,18 +62,6 @@ Currently I'm focused on:
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maadhav6677&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maadhav6677&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
----
-
 ## 📫 Connect
 
 - <a href="https://www.linkedin.com/in/maadhav-la2b061994/" target="_blank">LinkedIn</a>
